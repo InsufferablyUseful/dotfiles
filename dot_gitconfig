@@ -1,3 +1,5 @@
 [user]
 	email = benrobertson150@hotmail.co.uk
 	name = Ben Robertson
+[init]
+	defaultBranch = main
