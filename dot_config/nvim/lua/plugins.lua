@@ -12,6 +12,7 @@ vim.pack.add({
 'https://github.com/nvim-neotest/nvim-nio',
 'https://github.com/mfussenegger/nvim-dap',
 'https://github.com/rcarriga/nvim-dap-ui',
+'https://github.com/okuuva/auto-save.nvim'
 })
 require('lualine').setup {
 options = {

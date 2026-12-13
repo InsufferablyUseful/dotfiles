@@ -58,6 +58,7 @@ workspace 9 output HDMI-A-1
 gaps inner 8px
 gaps outer 4px
 
+{{ if ne .chezmoi.hostname "evdeck" }}
 # Shadows, comment these if you're on Sway and not SwayFX.
 shadows enable
 shadow_offset 4 4
@@ -70,7 +71,7 @@ default_border pixel 2px
 default_floating_border pixel 2px
 client.focused #000000 #000000 #ffffff
 client.unfocused #a6a6a6 #a6a6a6 #000000
-
+{{end}}
 ### Idle configuration
 #
 
