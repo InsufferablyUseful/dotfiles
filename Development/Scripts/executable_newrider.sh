@@ -1,9 +1,9 @@
 #!/bin/bash
-notify-send "Starting Rider update"
+notify-send "Starting GameDev update"
 if [ $(distrobox list | grep Rider | wc -l) = '1' ]; then
-distrobox stop --yes Rider 
-distrobox rm -f Rider
+distrobox stop --yes GameDev
+distrobox rm -f GameDev
 fi
-podman pull ghcr.io/insufferablyuseful/boxkit-dotnet:latest
-distrobox create --image ghcr.io/insufferablyuseful/boxkit-dotnet:latest --name Rider --home ~/DistroboxHomes/dotnetenv
-notify-send "Finished Rider update"
+podman pull ghcr.io/insufferablyuseful/gamedev:latest
+distrobox create --image ghcr.io/insufferablyuseful/gamedev:latest --name GameDev --home ~/DistroboxHomes/dotnetenv
+notify-send "Finished Gamedev update"
