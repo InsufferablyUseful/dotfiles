@@ -33,7 +33,11 @@ set $rofi_cmd rofi \
 set $menu $rofi_cmd -show combi -combi-modes drun#run -modes combi
 
 #Autostart
+{{ if eq .chezmoi.hostname "evdeck" }}
+exec syncthing-gtk
+{{ else }}
 exec syncthing
+{{ end }}
 exec_always kanshi
 exec_always gammastep -l geoclue2 -b 1:0.8  -t 6500:4000
 #Quickshell
