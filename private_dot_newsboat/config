@@ -1,2 +1,4 @@
 max-items 50
 auto-reload yes
+cleanup-on-quit nudge
+error-log "/home/evelyn/.newsboat/error"
