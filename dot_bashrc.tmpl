@@ -42,3 +42,6 @@ alias godot='godot > /dev/null 2>&1 &'
 alias chatgpt='chatgpt > /dev/null 2>&1 &'
 alias yt='yt-x -s'
 alias weather='${HOME}/Development/Scripts/get_weather.sh'
+{{ if eq .chezmoi.hostname "evdeck" }}
+export TERM="fbterm"
+{{ end }}
